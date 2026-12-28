@@ -3118,3 +3118,13 @@ a{transition:color .18s ease,background .18s ease}
   .brand-copy strong{font-size:10px}
   .hero-content h1{font-size:clamp(2.3rem,12vw,3.5rem)}
 }
+
+
+/* Preserve the original homepage layout hooks after school rebranding. */
+.why-edgemont-section{position:relative}
+.why-edgemont-heading{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:34px}
+.why-edgemont-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.why-edgemont-footer{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:28px}
+.brand-motto{display:none!important}
+@media(max-width:760px){.why-edgemont-heading{display:block}.why-edgemont-grid{grid-template-columns:1fr 1fr}.why-edgemont-footer{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.why-edgemont-grid{grid-template-columns:1fr}}
