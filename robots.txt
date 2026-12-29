@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edgemont-international-school-website-korecomecollege.vercel.app/sitemap.xml
